@@ -3,6 +3,6 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "webbluetooth": "^3.7.0"
+    "webbluetooth": "^7.1.1"
   }
 }
